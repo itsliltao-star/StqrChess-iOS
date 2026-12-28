@@ -1,0 +1,55 @@
+name: StqrChess
+options:
+  bundleIdPrefix: com.stqr
+  deploymentTarget:
+    iOS: "17.0"
+  generateSchema: true
+
+targets:
+  StqrChessApp:
+    type: application
+    platform: iOS
+    sources:
+      - Sources/App
+    dependencies:
+      - target: StqrChessExtension
+        embed: true
+    info:
+      path: Sources/App/Info.plist
+      properties:
+        UILaunchStoryboardName: ""
+        UISupportedInterfaceOrientations:
+          - UIInterfaceOrientationPortrait
+          - UIInterfaceOrientationLandscapeLeft
+          - UIInterfaceOrientationLandscapeRight
+        CFBundleDisplayName: StqrChess
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.stqr.chess
+        TARGETED_DEVICE_FAMILY: "1,2"
+        SWIFT_VERSION: "5.0"
+        GENERATE_INFOPLIST_FILE: NO
+
+  StqrChessExtension:
+    type: app-extension
+    platform: iOS
+    sources:
+      - Sources/Extension
+    info:
+      path: Sources/Extension/Info.plist
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.stqr.chess.extension
+        TARGETED_DEVICE_FAMILY: "1,2"
+        GENERATE_INFOPLIST_FILE: NO
+
+schemes:
+  StqrChessApp:
+    build:
+      targets:
+        StqrChessApp: all
+        StqrChessExtension: runtime
+    run:
+      config: Debug
+    archive:
+      config: Release

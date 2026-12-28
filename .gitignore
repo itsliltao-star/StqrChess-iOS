@@ -1,0 +1,4 @@
+.checks/
+build/
+DerivedData/
+*.ipa

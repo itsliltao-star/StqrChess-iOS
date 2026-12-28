@@ -1,0 +1,117 @@
+#cf-panel {
+  position: fixed;
+  right: 16px;
+  bottom: 16px;
+  width: 300px;
+  z-index: 2147483647;
+  background: rgba(16, 22, 16, 0.95);
+  color: #ecf5ec;
+  border: 1px solid #3f6a4a;
+  border-radius: 10px;
+  box-shadow: 0 8px 24px rgba(0,0,0,0.35);
+  font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+  font-size: 12px;
+  backdrop-filter: blur(4px);
+}
+#cf-panel * { box-sizing: border-box; }
+#cf-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 8px 10px;
+  background: #1d2a1f;
+  border-bottom: 1px solid #2f4a36;
+  border-radius: 10px 10px 0 0;
+  cursor: move;
+  user-select: none;
+}
+#cf-title { font-weight: 700; color: #9df0a8; }
+#cf-body { padding: 10px; }
+#cf-status { color: #b9ccb9; margin-bottom: 8px; white-space: pre-wrap; }
+#cf-moves { margin: 0; padding-left: 18px; }
+#cf-moves li { margin: 4px 0; line-height: 1.35; }
+#cf-controls { display: flex; gap: 6px; margin-top: 10px; }
+.cf-btn {
+  flex: 1;
+  border: 0;
+  border-radius: 6px;
+  padding: 7px 8px;
+  background: #355d3e;
+  color: #eef8ee;
+  cursor: pointer;
+  font-size: 11px;
+  font-weight: 700;
+}
+.cf-btn:hover { background: #41724c; }
+#cf-fen {
+  width: 100%;
+  margin-top: 8px;
+  padding: 7px;
+  border-radius: 6px;
+  border: 1px solid #3b5840;
+  background: #0f160f;
+  color: #dcebdc;
+  font-size: 11px;
+}
+#cf-toggle-mini {
+  background: transparent;
+  color: #9df0a8;
+  border: 0;
+  cursor: pointer;
+  font-size: 12px;
+  padding: 0 4px;
+}
+#cf-arrow-layer {
+  position: fixed;
+  pointer-events: none;
+  z-index: 2147483646;
+}
+.cf-badge {
+  display: inline-block;
+  padding: 1px 5px;
+  border-radius: 4px;
+  background: #264a2f;
+  color: #bff0c4;
+  margin-right: 6px;
+}
+#cf-eval-badge {
+  position: fixed;
+  display: none;
+  z-index: 2147483647;
+  transform: translateX(-100%);
+  padding: 4px 10px;
+  border-radius: 8px;
+  background: rgba(16, 22, 16, 0.92);
+  border: 1px solid #3f6a4a;
+  font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+  font-size: 14px;
+  font-weight: 700;
+  pointer-events: none;
+  white-space: nowrap;
+}
+#cf-arrowcolor-row {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  margin-top: 6px;
+  font-size: 11px;
+  color: #b9ccb9;
+  cursor: pointer;
+}
+#cf-arrow-color {
+  width: 44px;
+  height: 22px;
+  padding: 0;
+  border: 1px solid #3b5840;
+  background: transparent;
+  cursor: pointer;
+}
+#cf-showall-row {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  margin-top: 8px;
+  font-size: 11px;
+  color: #b9ccb9;
+  cursor: pointer;
+}
